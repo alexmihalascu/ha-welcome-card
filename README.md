@@ -3,6 +3,8 @@
 Simple, animation-free welcome header for a Home Assistant dashboard: clock,
 time-of-day greeting, today's weather, and an optional row of entity chips.
 
+![Welcome card with clock, weather and sun arc, with demo data](screenshot.png)
+
 ## Installation
 
 Add this repository to HACS as a custom **Dashboard** repository and install it.
@@ -11,7 +13,7 @@ Add this repository to HACS as a custom **Dashboard** repository and install it.
 type: custom:welcome-card
 weather: weather.forecast_home
 entities:
-  - sensor.iphone_alex_mihalascu_battery_level
+  - sensor.phone_battery_level
   - entity: person.alex
     name: Alex
     icon: mdi:account
